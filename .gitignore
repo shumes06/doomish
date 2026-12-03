@@ -1,0 +1,4 @@
+doomish
+*.o
+*.ppm
+.DS_Store
